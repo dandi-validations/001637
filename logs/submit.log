@@ -1,0 +1,590 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-20T12:48:21+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-20T12:48:21+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001637 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001637 --output ./derivatives bash './code/run.sh' '.' '001637' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001637/draft/dandiset.yaml?versionId=xte899Ry6vSWVeyQDGW3EPjEcCsaY8oy'"...
+2026-12-20T12:48:21+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001637 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830849/sub-830849_ses-ecephys-830849-2026-03-07-09-48-16_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830851/sub-830851_ses-ecephys-830851-2026-03-17-10-46-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830846/sub-830846_ses-ecephys-830846-2026-03-09-10-32-54_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830849/sub-830849_ses-ecephys-830849-2026-03-04-10-14-36_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830851/sub-830851_ses-ecephys-830851-2026-03-16-10-18-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830851/sub-830851_ses-ecephys-830851-2026-03-19-10-49-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830851/sub-830851_ses-ecephys-830851-2026-03-18-10-24-59_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830846/sub-830846_ses-ecephys-830846-2026-03-11-10-19-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830847/sub-830847_ses-ecephys-830847-2026-03-10-16-32-25_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830849/sub-830849_ses-ecephys-830849-2026-03-06-10-51-58_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834687/sub-834687_ses-ecephys-834687-2026-03-17-16-18-25_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848387/sub-848387_ses-ecephys-848387-2026-05-06-15-09-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830846/sub-830846_ses-ecephys-830846-2026-03-10-10-17-25_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830847/sub-830847_ses-ecephys-830847-2026-03-09-16-23-49_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834687/sub-834687_ses-ecephys-834687-2026-03-18-15-50-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830847/sub-830847_ses-ecephys-830847-2026-03-11-15-46-40_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830847/sub-830847_ses-ecephys-830847-2026-03-12-17-14-42_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830846/sub-830846_ses-ecephys-830846-2026-03-12-11-09-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848390/sub-848390_ses-ecephys-848390-2026-05-04-10-22-33_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-820459/sub-820459_ses-ecephys-820459-2025-11-10-15-07-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834686/sub-834686_ses-ecephys-834686-2026-03-25-15-47-48_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830795/sub-830795_ses-ecephys-830795-2026-02-26-16-01-33_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848390/sub-848390_ses-ecephys-848390-2026-05-06-09-54-56_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834687/sub-834687_ses-ecephys-834687-2026-03-19-16-06-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848390/sub-848390_ses-ecephys-848390-2026-05-05-10-08-25_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830794/sub-830794_ses-ecephys-830794-2026-01-27-11-25-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834686/sub-834686_ses-ecephys-834686-2026-03-24-15-41-18_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830852/sub-830852_ses-ecephys-830852-2026-02-25-10-32-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-820459/sub-820459_ses-ecephys-820459-2025-11-12-14-34-33_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834691/sub-834691_ses-ecephys-834691-2026-02-17-10-49-35_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830794/sub-830794_ses-ecephys-830794-2026-01-29-11-12-57_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834687/sub-834687_ses-ecephys-834687-2026-03-16-16-33-30_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834691/sub-834691_ses-ecephys-834691-2026-02-16-11-02-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848387/sub-848387_ses-ecephys-848387-2026-05-05-15-55-50_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848387/sub-848387_ses-ecephys-848387-2026-05-07-15-46-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830852/sub-830852_ses-ecephys-830852-2026-02-24-10-20-58_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-820454/sub-820454_ses-ecephys-820454-2025-11-04-14-59-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830795/sub-830795_ses-ecephys-830795-2026-02-23-15-03-59_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830794/sub-830794_ses-ecephys-830794-2026-01-26-12-02-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-832691/sub-832691_ses-ecephys-832691-2026-03-25-10-22-33_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834686/sub-834686_ses-ecephys-834686-2026-03-23-17-08-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830849/sub-830849_ses-ecephys-830849-2026-03-05-10-41-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830848/sub-830848_ses-ecephys-830848-2026-03-03-14-02-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830848/sub-830848_ses-ecephys-830848-2026-03-02-15-05-26_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830848/sub-830848_ses-ecephys-830848-2026-03-04-15-34-54_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848387/sub-848387_ses-ecephys-848387-2026-05-04-16-19-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-834686/sub-834686_ses-ecephys-834686-2026-03-26-16-15-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-820454/sub-820454_ses-ecephys-820454-2025-11-07-10-54-23_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-820454/sub-820454_ses-ecephys-820454-2025-11-06-16-00-27_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830795/sub-830795_ses-ecephys-830795-2026-02-24-15-08-59_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-832691/sub-832691_ses-ecephys-832691-2026-03-26-10-51-37_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830852/sub-830852_ses-ecephys-830852-2026-02-26-10-49-56_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-820454/sub-820454_ses-ecephys-820454-2025-11-05-15-21-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-832691/sub-832691_ses-ecephys-832691-2026-03-24-10-04-30_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830795/sub-830795_ses-ecephys-830795-2026-02-25-16-03-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-832691/sub-832691_ses-ecephys-832691-2026-03-23-11-28-47_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830852/sub-830852_ses-ecephys-830852-2026-02-23-10-31-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830848/sub-830848_ses-ecephys-830848-2026-03-05-16-07-50_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-848390/sub-848390_ses-ecephys-848390-2026-05-07-10-22-45_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001637/sub-830794/sub-830794_ses-ecephys-830794-2026-01-28-11-01-44_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 60)
+Registered 60 of 60 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001637 (--missing-file-content=stream, -J 8) ===
+2026-12-20 12:48:29,617 [    INFO] Validating 60 files
+2026-12-20 12:48:59,359 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:48:59,711 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:49:00,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:49:00,304 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:49:00,599 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:49:01,414 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:49:01,463 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:49:02,187 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:49:43,647 [    INFO] [1/60] sub-830851/sub-830851_ses-ecephys-830851-2026-03-19-10-49-11_ecephys.nwb: 9 issues
+2026-12-20 12:49:44,691 [    INFO] [2/60] sub-832691/sub-832691_ses-ecephys-832691-2026-03-26-10-51-37_ecephys.nwb: 9 issues
+2026-12-20 12:49:45,803 [    INFO] [3/60] sub-832691/sub-832691_ses-ecephys-832691-2026-03-25-10-22-33_ecephys.nwb: 9 issues
+2026-12-20 12:49:45,811 [    INFO] [4/60] sub-832691/sub-832691_ses-ecephys-832691-2026-03-24-10-04-30_ecephys.nwb: 9 issues
+2026-12-20 12:49:45,974 [    INFO] [5/60] sub-830851/sub-830851_ses-ecephys-830851-2026-03-17-10-46-04_ecephys.nwb: 9 issues
+2026-12-20 12:49:48,684 [    INFO] [6/60] sub-830851/sub-830851_ses-ecephys-830851-2026-03-18-10-24-59_ecephys.nwb: 9 issues
+2026-12-20 12:49:50,453 [    INFO] [7/60] sub-830851/sub-830851_ses-ecephys-830851-2026-03-16-10-18-07_ecephys.nwb: 9 issues
+2026-12-20 12:49:51,637 [    INFO] [8/60] sub-832691/sub-832691_ses-ecephys-832691-2026-03-23-11-28-47_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:50:47,497 [    INFO] [9/60] sub-830848/sub-830848_ses-ecephys-830848-2026-03-05-16-07-50_ecephys.nwb: 9 issues
+2026-12-20 12:50:49,969 [    INFO] [10/60] sub-830848/sub-830848_ses-ecephys-830848-2026-03-03-14-02-09_ecephys.nwb: 9 issues
+2026-12-20 12:50:50,401 [    INFO] [11/60] sub-830848/sub-830848_ses-ecephys-830848-2026-03-04-15-34-54_ecephys.nwb: 9 issues
+2026-12-20 12:50:54,551 [    INFO] [12/60] sub-830846/sub-830846_ses-ecephys-830846-2026-03-12-11-09-13_ecephys.nwb: 9 issues
+2026-12-20 12:50:57,033 [    INFO] [13/60] sub-830848/sub-830848_ses-ecephys-830848-2026-03-02-15-05-26_ecephys.nwb: 9 issues
+2026-12-20 12:50:57,522 [    INFO] [14/60] sub-830846/sub-830846_ses-ecephys-830846-2026-03-10-10-17-25_ecephys.nwb: 9 issues
+2026-12-20 12:50:59,557 [    INFO] [15/60] sub-830846/sub-830846_ses-ecephys-830846-2026-03-11-10-19-32_ecephys.nwb: 9 issues
+2026-12-20 12:50:59,843 [    INFO] [16/60] sub-830846/sub-830846_ses-ecephys-830846-2026-03-09-10-32-54_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:51:51,360 [    INFO] [17/60] sub-820459/sub-820459_ses-ecephys-820459-2025-11-12-14-34-33_ecephys.nwb: 8 issues
+2026-12-20 12:51:57,477 [    INFO] [18/60] sub-830849/sub-830849_ses-ecephys-830849-2026-03-05-10-41-20_ecephys.nwb: 8 issues
+2026-12-20 12:51:58,917 [    INFO] [19/60] sub-830794/sub-830794_ses-ecephys-830794-2026-01-27-11-25-31_ecephys.nwb: 8 issues
+2026-12-20 12:52:01,432 [    INFO] [20/60] sub-830849/sub-830849_ses-ecephys-830849-2026-03-07-09-48-16_ecephys.nwb: 8 issues
+2026-12-20 12:52:02,444 [    INFO] [21/60] sub-830794/sub-830794_ses-ecephys-830794-2026-01-29-11-12-57_ecephys.nwb: 9 issues
+2026-12-20 12:52:03,453 [    INFO] [22/60] sub-820459/sub-820459_ses-ecephys-820459-2025-11-10-15-07-13_ecephys.nwb: 9 issues
+2026-12-20 12:52:04,783 [    INFO] [23/60] sub-830794/sub-830794_ses-ecephys-830794-2026-01-28-11-01-44_ecephys.nwb: 8 issues
+2026-12-20 12:52:17,363 [    INFO] [24/60] sub-830794/sub-830794_ses-ecephys-830794-2026-01-26-12-02-05_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:52:58,780 [    INFO] [25/60] sub-830849/sub-830849_ses-ecephys-830849-2026-03-06-10-51-58_ecephys.nwb: 9 issues
+2026-12-20 12:53:06,635 [    INFO] [26/60] sub-848390/sub-848390_ses-ecephys-848390-2026-05-07-10-22-45_ecephys.nwb: 9 issues
+2026-12-20 12:53:08,627 [    INFO] [27/60] sub-830849/sub-830849_ses-ecephys-830849-2026-03-04-10-14-36_ecephys.nwb: 8 issues
+2026-12-20 12:53:11,190 [    INFO] [28/60] sub-848390/sub-848390_ses-ecephys-848390-2026-05-06-09-54-56_ecephys.nwb: 9 issues
+2026-12-20 12:53:11,959 [    INFO] [29/60] sub-848390/sub-848390_ses-ecephys-848390-2026-05-05-10-08-25_ecephys.nwb: 9 issues
+2026-12-20 12:53:25,547 [    INFO] [30/60] sub-848390/sub-848390_ses-ecephys-848390-2026-05-04-10-22-33_ecephys.nwb: 9 issues
+2026-12-20 12:53:26,263 [    INFO] [31/60] sub-830852/sub-830852_ses-ecephys-830852-2026-02-25-10-32-11_ecephys.nwb: 9 issues
+2026-12-20 12:53:27,207 [    INFO] [32/60] sub-830852/sub-830852_ses-ecephys-830852-2026-02-23-10-31-02_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:54:01,972 [    INFO] [33/60] sub-830852/sub-830852_ses-ecephys-830852-2026-02-26-10-49-56_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:54:11,337 [    INFO] [34/60] sub-830852/sub-830852_ses-ecephys-830852-2026-02-24-10-20-58_ecephys.nwb: 9 issues
+2026-12-20 12:54:16,403 [    INFO] [35/60] sub-834687/sub-834687_ses-ecephys-834687-2026-03-17-16-18-25_ecephys.nwb: 9 issues
+2026-12-20 12:54:17,974 [    INFO] [36/60] sub-834687/sub-834687_ses-ecephys-834687-2026-03-18-15-50-10_ecephys.nwb: 9 issues
+2026-12-20 12:54:21,918 [    INFO] [37/60] sub-834687/sub-834687_ses-ecephys-834687-2026-03-19-16-06-07_ecephys.nwb: 9 issues
+2026-12-20 12:54:31,273 [    INFO] [38/60] sub-848387/sub-848387_ses-ecephys-848387-2026-05-05-15-55-50_ecephys.nwb: 9 issues
+2026-12-20 12:54:36,021 [    INFO] [39/60] sub-834687/sub-834687_ses-ecephys-834687-2026-03-16-16-33-30_ecephys.nwb: 9 issues
+2026-12-20 12:54:36,758 [    INFO] [40/60] sub-848387/sub-848387_ses-ecephys-848387-2026-05-04-16-19-01_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:55:10,976 [    INFO] [41/60] sub-848387/sub-848387_ses-ecephys-848387-2026-05-07-15-46-10_ecephys.nwb: 9 issues
+2026-12-20 12:55:12,553 [    INFO] [42/60] sub-848387/sub-848387_ses-ecephys-848387-2026-05-06-15-09-10_ecephys.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:55:22,528 [    INFO] [43/60] sub-834686/sub-834686_ses-ecephys-834686-2026-03-25-15-47-48_ecephys.nwb: 9 issues
+2026-12-20 12:55:23,266 [    INFO] [44/60] sub-834686/sub-834686_ses-ecephys-834686-2026-03-26-16-15-13_ecephys.nwb: 9 issues
+2026-12-20 12:55:33,044 [    INFO] [45/60] sub-834686/sub-834686_ses-ecephys-834686-2026-03-23-17-08-31_ecephys.nwb: 9 issues
+2026-12-20 12:55:42,072 [    INFO] [46/60] sub-834686/sub-834686_ses-ecephys-834686-2026-03-24-15-41-18_ecephys.nwb: 9 issues
+2026-12-20 12:55:42,886 [    INFO] [47/60] sub-830847/sub-830847_ses-ecephys-830847-2026-03-10-16-32-25_ecephys.nwb: 9 issues
+2026-12-20 12:55:42,896 [    INFO] [48/60] sub-830847/sub-830847_ses-ecephys-830847-2026-03-09-16-23-49_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:56:18,813 [    INFO] [49/60] sub-830847/sub-830847_ses-ecephys-830847-2026-03-11-15-46-40_ecephys.nwb: 9 issues
+2026-12-20 12:56:19,583 [    INFO] [50/60] sub-834691/sub-834691_ses-ecephys-834691-2026-02-17-10-49-35_ecephys.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:56:21,527 [    INFO] [51/60] sub-830847/sub-830847_ses-ecephys-830847-2026-03-12-17-14-42_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:56:28,479 [    INFO] [52/60] sub-830795/sub-830795_ses-ecephys-830795-2026-02-26-16-01-33_ecephys.nwb: 8 issues
+2026-12-20 12:56:34,739 [    INFO] [53/60] sub-834691/sub-834691_ses-ecephys-834691-2026-02-16-11-02-15_ecephys.nwb: 9 issues
+2026-12-20 12:56:44,357 [    INFO] [54/60] sub-830795/sub-830795_ses-ecephys-830795-2026-02-25-16-03-31_ecephys.nwb: 8 issues
+2026-12-20 12:56:49,229 [    INFO] [55/60] sub-830795/sub-830795_ses-ecephys-830795-2026-02-24-15-08-59_ecephys.nwb: 9 issues
+2026-12-20 12:56:51,565 [    INFO] [56/60] sub-830795/sub-830795_ses-ecephys-830795-2026-02-23-15-03-59_ecephys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '40 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals '5 hz pulse train_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'raised_cosine_presentations' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-20 12:57:33,075 [    INFO] [57/60] sub-820454/sub-820454_ses-ecephys-820454-2025-11-07-10-54-23_ecephys.nwb: 9 issues
+2026-12-20 12:57:33,607 [    INFO] [58/60] sub-820454/sub-820454_ses-ecephys-820454-2025-11-06-16-00-27_ecephys.nwb: 9 issues
+2026-12-20 12:57:35,335 [    INFO] [59/60] sub-820454/sub-820454_ses-ecephys-820454-2025-11-05-15-21-15_ecephys.nwb: 9 issues
+2026-12-20 12:57:42,145 [    INFO] [60/60] sub-820454/sub-820454_ses-ecephys-820454-2025-11-04-14-59-22_ecephys.nwb: 9 issues
+2026-12-20 12:57:43,755 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 590
+By severity:
+  WARNING: 530
+  INFO: 60
+By validator:
+  nwbinspector: 530
+  dandi: 60
+By standard:
+  N/A: 530
+  DANDI-LAYOUT: 60
+2026-12-20 12:57:43,756 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.48.27Z-4177.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-20 12:57:44,484 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.44Z-19435.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001637/001637/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001637/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-20T12:57:47+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001637 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001637 --output ./derivatives bash './code/run.sh' '.' '001637' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001637/draft/dandiset.yaml?versionId=xte899Ry6vSWVeyQDGW3EPjEcCsaY8oy'
+Log files location: ./logs/duct_
+Wall Clock Time: 566.079 sec
+Memory Peak Usage (RSS): 10.8 GB
+Memory Average Usage (RSS): 8.4 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 54.6 GB
+Memory Peak Percentage: 63.70%
+Memory Average Percentage: 49.39%
+CPU Peak Usage: 452.00%
+Average CPU Usage: 127.66%
+
